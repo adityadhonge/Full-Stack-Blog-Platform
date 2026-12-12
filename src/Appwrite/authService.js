@@ -17,21 +17,7 @@ class AuthService {
 
     }
 
-    // async createAccount({email,password,name}){
-    //     try{
-    //         await this.account.create({
-    //             userId: ID.unique(),
-    //             email,
-    //             password,
-    //             name
-    //         })
-
-    //         return await this.login({email,password})
-    //     }catch(err){
-    //         console.log("Auth service :: createAccount",err);
-    //         throw err
-    //     }
-    // }
+  
 
     async signUp({email, password , name}){
 
