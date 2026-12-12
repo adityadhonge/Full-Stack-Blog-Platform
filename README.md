@@ -25,6 +25,10 @@ A React blog application where users can sign up, sign in, browse posts, and cre
 
 ![Post editor page](./screenshots/AddPost.png)
 
+### Post management
+
+![Post page with edit and delete actions](./screenshots/EditPost.png)
+
 ### Guest view
 
 ![Home page shown to a signed-out visitor](./screenshots/unAuthorise.png)
