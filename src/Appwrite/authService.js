@@ -17,7 +17,12 @@ class AuthService {
 
     }
 
+<<<<<<< HEAD
   
+=======
+   
+    
+>>>>>>> 9b251c0 (adding screenshots to readme)
 
     async signUp({email, password , name}){
 

@@ -11,6 +11,24 @@ A React blog application where users can sign up, sign in, browse posts, and cre
 - Browse posts and view individual post pages
 - Redux Toolkit for authentication state
 
+## Screenshots
+
+### Home page
+
+![Blog platform home page](./screenshots/home.png)
+
+### Sign-in page
+
+![Blog platform sign-in page](./screenshots/login.png)
+
+### Create a post
+
+![Post editor page](./screenshots/AddPost.png)
+
+### Guest view
+
+![Home page shown to a signed-out visitor](./screenshots/unAuthorise.png)
+
 ## Tech stack
 
 - React 19 and Vite
